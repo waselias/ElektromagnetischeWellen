@@ -1,37 +1,36 @@
 <!--
 author:   Physik-Fachbereich
-version:  1.0.0
+version:  1.1.0
 language: de
 narrator: Deutsch Female
 comment:  Physik Grundkurs Klasse 12 (Brandenburg, Sek II) – Themenfeld Schwingungen und Wellen:
           Entstehung, Form, Ausbreitung und Eigenschaften elektromagnetischer Wellen
-          mit Wiederholung des elektromagnetischen Schwingkreises und Ausblick auf das EM-Spektrum.
+          mit Wiederholung des elektromagnetischen Schwingkreises und Ausblick auf das elektromagnetische Spektrum.
 -->
 
 # Elektromagnetische Wellen
 
 **Physik – Grundkurs Klasse 12**
 
-> Radio, WLAN, Handy, Licht, Röntgenbild: Hinter all dem stecken elektromagnetische Wellen.
-> In dieser Einheit klären wir, **wie** sie entstehen, **wie** sie aussehen, **wie** sie sich ausbreiten
-> und **welche Eigenschaften** sie haben.
+> Rundfunk, WLAN, Mobilfunk, sichtbares Licht und Röntgenstrahlung beruhen auf demselben physikalischen Phänomen: elektromagnetischen Wellen.
+> Diese Lerneinheit behandelt die Entstehung elektromagnetischer Wellen, ihre Struktur, ihre Ausbreitung sowie ihre charakteristischen Eigenschaften.
 
-**Lernziele** – Am Ende dieser Einheit kannst du …
+**Lernziele** – Nach Bearbeitung dieser Lerneinheit können Sie
 
 1. die Vorgänge im elektromagnetischen Schwingkreis beschreiben und die Thomsonsche Schwingungsgleichung anwenden,
-2. erklären, wie aus einem geschlossenen Schwingkreis ein Hertzscher Dipol wird,
+2. den Übergang vom geschlossenen Schwingkreis zum Hertzschen Dipol erläutern,
 3. die Entstehung und Ablösung einer elektromagnetischen Welle qualitativ beschreiben,
-4. die Struktur einer EM-Welle (Transversalwelle, $\vec E \perp \vec B \perp \vec c$) darstellen,
-5. die Ausbreitungsgeschwindigkeit angeben und mit $c = \lambda \cdot f$ rechnen,
+4. die Struktur einer elektromagnetischen Welle ($\vec E \perp \vec B \perp \vec c$) darstellen,
+5. die Ausbreitungsgeschwindigkeit angeben und Berechnungen mit $c = \lambda \cdot f$ durchführen,
 6. Reflexion, Brechung, Beugung, Interferenz und Polarisation als Welleneigenschaften nachweisen,
-7. das elektromagnetische Spektrum grob gliedern.
+7. das elektromagnetische Spektrum in seine Bereiche gliedern.
 
 **Gliederung**
 
 1. Wiederholung: Der elektromagnetische Schwingkreis
 2. Vom geschlossenen zum offenen Schwingkreis – der Hertzsche Dipol
 3. Entstehung elektromagnetischer Wellen
-4. Form und Struktur einer EM-Welle
+4. Form und Struktur einer elektromagnetischen Welle
 5. Ausbreitung elektromagnetischer Wellen
 6. Eigenschaften elektromagnetischer Wellen
 7. Ausblick: Das elektromagnetische Spektrum
@@ -41,47 +40,38 @@ comment:  Physik Grundkurs Klasse 12 (Brandenburg, Sek II) – Themenfeld Schwin
 ## 1. Wiederholung: Der elektromagnetische Schwingkreis
 
 --{{0}}--
-Bevor wir zu den Wellen kommen, wiederholen wir den elektromagnetischen Schwingkreis.
-Er ist sozusagen die Keimzelle jeder elektromagnetischen Welle.
+Zu Beginn wird der elektromagnetische Schwingkreis wiederholt. Er bildet die Grundlage für das Verständnis
+der Erzeugung elektromagnetischer Wellen.
 
-Ein **elektromagnetischer Schwingkreis** (LC-Schwingkreis) besteht aus einem **Kondensator** mit der Kapazität $C$ und einer **Spule** mit der Induktivität $L$.
+Ein **elektromagnetischer Schwingkreis** (LC-Schwingkreis) besteht aus einem **Kondensator** der Kapazität $C$ und einer **Spule** der Induktivität $L$.
 
-```ascii
-          S
-   +-----/ ------+
-   |             |
-  ---            )
-  --- C          ) L
-   |             )
-   |             |
-   +-------------+
-```
+![Schaltskizze eines LC-Schwingkreises mit Kondensator C, Spule L und Schalter S](img/schwingkreis.svg)
 
-Wird der Kondensator aufgeladen und anschließend über die Spule entladen, entsteht eine **elektromagnetische Schwingung**: Ladung, Spannung und Stromstärke ändern sich periodisch.
+Wird der zuvor aufgeladene Kondensator über die Spule entladen, entsteht eine **elektromagnetische Schwingung**: Ladung, Spannung und Stromstärke ändern sich periodisch.
 
 
 ### Ablauf einer Schwingungsperiode
 
 --{{0}}--
-Schauen wir uns eine Periode Schritt für Schritt an. Entscheidend ist, dass sich die Energie
-ständig zwischen dem elektrischen Feld des Kondensators und dem magnetischen Feld der Spule hin- und herbewegt.
+Im Folgenden wird eine vollständige Periode betrachtet. Wesentlich ist, dass die Energie fortlaufend zwischen
+dem elektrischen Feld des Kondensators und dem magnetischen Feld der Spule umgewandelt wird.
 
 | Zeitpunkt | Kondensator | Spule | Energie |
 |-----------|-------------|-------|---------|
-| $t = 0$ | voll geladen, $U = U_{max}$ | $I = 0$ | nur im **elektrischen Feld**: $W_{el} = \frac{1}{2} C U_{max}^2$ |
-| $t = \frac{T}{4}$ | entladen, $U = 0$ | $I = I_{max}$ | nur im **magnetischen Feld**: $W_{mag} = \frac{1}{2} L I_{max}^2$ |
-| $t = \frac{T}{2}$ | umgekehrt geladen, $U = -U_{max}$ | $I = 0$ | wieder nur im elektrischen Feld |
-| $t = \frac{3T}{4}$ | entladen, $U = 0$ | $I = -I_{max}$ | wieder nur im magnetischen Feld |
+| $t = 0$ | vollständig geladen, $U = U_{max}$ | $I = 0$ | ausschließlich im **elektrischen Feld**: $W_{el} = \frac{1}{2} C U_{max}^2$ |
+| $t = \frac{T}{4}$ | entladen, $U = 0$ | $I = I_{max}$ | ausschließlich im **magnetischen Feld**: $W_{mag} = \frac{1}{2} L I_{max}^2$ |
+| $t = \frac{T}{2}$ | entgegengesetzt geladen, $U = -U_{max}$ | $I = 0$ | erneut ausschließlich im elektrischen Feld |
+| $t = \frac{3T}{4}$ | entladen, $U = 0$ | $I = -I_{max}$ | erneut ausschließlich im magnetischen Feld |
 | $t = T$ | Ausgangszustand | $I = 0$ | — |
 
 {{1}}
-**Warum fließt der Strom weiter, obwohl der Kondensator schon leer ist?**
+**Weshalb fließt der Strom weiter, nachdem der Kondensator vollständig entladen ist?**
 
 {{1}}
-Die **Selbstinduktion** der Spule verhindert, dass der Strom schlagartig zusammenbricht. Das zusammenfallende Magnetfeld induziert eine Spannung, die den Strom aufrechterhält – der Kondensator wird dadurch umgekehrt aufgeladen. Die Spule wirkt also wie eine „träge Masse“ beim Federpendel.
+Ursache ist die **Selbstinduktion** der Spule. Das sich abbauende Magnetfeld induziert eine Spannung, die nach der Lenzschen Regel der Abnahme der Stromstärke entgegenwirkt. Dadurch wird der Stromfluss aufrechterhalten und der Kondensator mit umgekehrter Polung aufgeladen. Die Induktivität der Spule übernimmt damit eine ähnliche Rolle wie die träge Masse beim Federschwinger.
 
 {{2}}
-> **Merke:** Spannung $U(t)$ und Stromstärke $I(t)$ sind um eine Viertelperiode ($\frac{T}{4}$, also $90°$) gegeneinander phasenverschoben.
+> **Merke:** Spannung $U(t)$ und Stromstärke $I(t)$ sind um eine Viertelperiode ($\frac{T}{4}$, entsprechend $90°$) gegeneinander phasenverschoben.
 >
 > $$U(t) = U_{max} \cdot \cos(\omega t) \qquad I(t) = -I_{max} \cdot \sin(\omega t)$$
 
@@ -94,13 +84,13 @@ Die **Selbstinduktion** der Spule verhindert, dass der Strom schlagartig zusamme
 | Geschwindigkeit $v$ | Stromstärke $I$ |
 | Masse $m$ (Trägheit) | Induktivität $L$ |
 | Federkonstante $D$ | Kehrwert der Kapazität $\frac{1}{C}$ |
-| potenzielle (Spann-)Energie $\frac{1}{2} D s^2$ | elektrische Feldenergie $\frac{1}{2} \frac{Q^2}{C}$ |
+| Spannenergie $\frac{1}{2} D s^2$ | elektrische Feldenergie $\frac{1}{2} \frac{Q^2}{C}$ |
 | kinetische Energie $\frac{1}{2} m v^2$ | magnetische Feldenergie $\frac{1}{2} L I^2$ |
 | $T = 2\pi \sqrt{\frac{m}{D}}$ | $T = 2\pi \sqrt{L \cdot C}$ |
 
 --{{1}}--
-Wenn du die Formel für den Federschwinger kennst, kannst du die Thomsonsche Gleichung direkt übersetzen:
-Aus m wird L, aus D wird eins durch C.
+Die Gleichung für die Periodendauer des Federschwingers lässt sich unmittelbar übertragen:
+Die Masse m entspricht der Induktivität L, die Federkonstante D dem Kehrwert der Kapazität.
 
 
 ### Die Thomsonsche Schwingungsgleichung
@@ -117,8 +107,8 @@ mit $[L] = 1\,\text{H}$ (Henry) und $[C] = 1\,\text{F}$ (Farad).
 **Folgerungen:**
 
 {{1}}
-* Größere Kapazität oder größere Induktivität → **längere** Periodendauer, **kleinere** Frequenz.
-* Für **hohe Frequenzen** braucht man **kleine** Werte für $L$ und $C$.
+* Eine Vergrößerung der Kapazität oder der Induktivität führt zu einer **größeren** Periodendauer und damit zu einer **kleineren** Frequenz.
+* **Hohe Frequenzen** erfordern **kleine** Werte für $L$ und $C$.
 
 {{2}}
 **Beispiel:** $L = 250\,\text{mH}$, $C = 4\,\mu\text{F}$
@@ -130,9 +120,9 @@ T = 2\pi \sqrt{0{,}25\,\text{H} \cdot 4 \cdot 10^{-6}\,\text{F}} = 2\pi \cdot 10
 $$
 
 
-### Interaktiv: Thomson-Rechner
+### Interaktiv: Berechnung der Eigenfrequenz
 
-Verändere $L$ und $C$ mit den Schiebereglern und beobachte die Eigenfrequenz.
+Verändern Sie $L$ und $C$ mithilfe der Schieberegler und beobachten Sie die Auswirkung auf die Eigenfrequenz.
 
 Induktivität $L$ in mH: <script input="range" input-always-active value="250" min="1" max="1000" step="1" default="250" output="L">@input</script>
 
@@ -150,117 +140,86 @@ let C = @input(`C`) * 1e-6;
 (1 / (2 * Math.PI * Math.sqrt(L * C))).toFixed(1) + " Hz"
 </script>
 
-**Arbeitsauftrag:** Wie musst du $C$ verändern, um die Frequenz zu verdoppeln, wenn $L$ gleich bleibt?
+**Aufgabe:** Wie muss die Kapazität $C$ verändert werden, damit sich die Eigenfrequenz bei konstanter Induktivität $L$ verdoppelt?
 
-[(X)] $C$ auf ein Viertel verkleinern
-[( )] $C$ halbieren
-[( )] $C$ verdoppeln
-[( )] $C$ vervierfachen
-[[?]] In der Formel steht $C$ unter einer Wurzel.
+[(X)] $C$ muss auf ein Viertel verringert werden.
+[( )] $C$ muss halbiert werden.
+[( )] $C$ muss verdoppelt werden.
+[( )] $C$ muss vervierfacht werden.
+[[?]] Beachten Sie, dass $C$ in der Gleichung unter einer Wurzel steht.
 ****************************************
-Da $f \sim \frac{1}{\sqrt{C}}$ gilt, muss $\sqrt{C}$ halbiert werden – also $C$ auf ein Viertel sinken.
+Wegen $f \sim \frac{1}{\sqrt{C}}$ muss $\sqrt{C}$ halbiert werden. Die Kapazität ist folglich auf ein Viertel zu verringern.
 ****************************************
 
 
 ### Gedämpfte und ungedämpfte Schwingung
 
 --{{0}}--
-In einem echten Schwingkreis gibt es immer einen ohmschen Widerstand. Ein Teil der Energie wird in
-thermische Energie umgewandelt, die Schwingung klingt ab.
+In einem realen Schwingkreis ist stets ein ohmscher Widerstand vorhanden. Ein Teil der Energie wird daher
+in thermische Energie umgewandelt, und die Amplitude der Schwingung nimmt ab.
 
-* **Gedämpfte Schwingung:** Der ohmsche Widerstand $R$ der Leitungen und der Spule wandelt Energie in thermische Energie um → die Amplitude nimmt exponentiell ab.
-* **Ungedämpfte Schwingung:** Die Energieverluste müssen im Takt der Eigenfrequenz ersetzt werden – z. B. durch eine **Rückkopplungsschaltung** (Meißner-Schaltung) mit Transistor.
+* **Gedämpfte Schwingung:** Der ohmsche Widerstand $R$ der Leitungen und der Spule bewirkt eine Umwandlung elektrischer Energie in thermische Energie. Die Amplitude nimmt exponentiell ab.
+* **Ungedämpfte Schwingung:** Die Energieverluste müssen im Takt der Eigenfrequenz ausgeglichen werden. Dies geschieht beispielsweise durch eine **Rückkopplungsschaltung** (Meißner-Schaltung) mit einem Transistor.
 
-```ascii
-  gedämpft:                         ungedämpft (Rückkopplung):
+![Spannungsverlauf einer gedämpften und einer ungedämpften elektromagnetischen Schwingung](img/daempfung.svg)
 
-  U |\                              U |  _     _     _     _
-    | \  _                            | / \   / \   / \   /
-    |  \/ \  _                        |/   \ /   \ /   \ /
-    +------\/-\/~~~~~~~~ t            +-----\-----\-----\---- t
-    |                                 |      \_/   \_/   \_/
-```
+**Frage:** Wo befindet sich die Energie des Schwingkreises in dem Moment, in dem die Spannung am Kondensator null ist?
 
-**Frage:** Was passiert mit der Energie im Schwingkreis, wenn die Spannung am Kondensator gerade null ist?
-
-[( )] Die Energie ist vollständig in Wärme umgewandelt.
-[(X)] Die Energie steckt (fast) vollständig im Magnetfeld der Spule.
-[( )] Die Energie steckt im elektrischen Feld des Kondensators.
-[( )] Es ist keine Energie mehr im Schwingkreis.
+[( )] Die Energie wurde vollständig in thermische Energie umgewandelt.
+[(X)] Die Energie ist (nahezu) vollständig im Magnetfeld der Spule gespeichert.
+[( )] Die Energie ist im elektrischen Feld des Kondensators gespeichert.
+[( )] Im Schwingkreis ist keine Energie mehr vorhanden.
 ****************************************
-Bei $U = 0$ ist die Stromstärke maximal – die Energie ist im **magnetischen Feld** der Spule gespeichert: $W_{mag} = \frac{1}{2} L I_{max}^2$.
+Bei $U = 0$ ist die Stromstärke maximal. Die Energie ist im **magnetischen Feld** der Spule gespeichert: $W_{mag} = \frac{1}{2} L I_{max}^2$.
 ****************************************
 
 
 ## 2. Vom geschlossenen zum offenen Schwingkreis
 
 --{{0}}--
-Ein normaler Schwingkreis strahlt praktisch keine Energie ab: Das elektrische Feld bleibt im Kondensator,
-das magnetische Feld in der Spule. Wie bekommen wir die Felder nach draußen?
+Ein geschlossener Schwingkreis gibt nahezu keine Energie an seine Umgebung ab, da das elektrische Feld auf den Kondensator
+und das magnetische Feld auf die Spule beschränkt bleibt. Es ist daher zu klären, wie die Felder in den umgebenden Raum gelangen können.
 
-**Problem:** Im geschlossenen Schwingkreis sind die Felder auf kleine Raumbereiche **konzentriert**:
+**Ausgangsproblem:** Im geschlossenen Schwingkreis sind die Felder auf kleine Raumbereiche **beschränkt**:
 
-* das elektrische Feld zwischen den Kondensatorplatten,
-* das magnetische Feld im Inneren der Spule.
+* das elektrische Feld auf den Raum zwischen den Kondensatorplatten,
+* das magnetische Feld auf das Innere der Spule.
 
-Es wird kaum Energie in den Raum abgestrahlt. Außerdem ist die Frequenz (Hz bis kHz) viel zu klein für eine wirksame Abstrahlung.
-
-{{1}}
-**Lösungsidee (Heinrich Hertz, 1886):** Den Schwingkreis „aufbiegen“!
+Eine Abstrahlung von Energie in den Raum findet praktisch nicht statt. Zudem ist die Frequenz (Hz- bis kHz-Bereich) für eine wirksame Abstrahlung zu gering.
 
 {{1}}
-```ascii
-   geschlossener         Platten auseinander,      offener Schwingkreis:
-   Schwingkreis          weniger Windungen         Hertzscher Dipol
+**Lösungsansatz (Heinrich Hertz, 1886):** Der Schwingkreis wird schrittweise geöffnet.
 
-   +--||--+               +-   -+                        +
-   |      |              /       \                       |
-   |      )             |         |                      |
-   |      )              \       /                       |
-   +------+               +-~~~-+                        |
-                                                         +
-    L, C groß             L, C kleiner              L, C sehr klein
-    f klein               f größer                  f sehr groß
-```
+{{1}}
+![Schrittweiser Übergang vom geschlossenen Schwingkreis über einen geöffneten Schwingkreis zum Hertzschen Dipol](img/offener_schwingkreis.svg)
 
 {{2}}
-* Die Kondensatorplatten werden auseinandergezogen und verkleinert → $C$ wird kleiner.
-* Die Spule wird zu einem geraden Leiterstück → $L$ wird kleiner.
-* Nach Thomson: $f = \frac{1}{2\pi\sqrt{LC}}$ wird **sehr groß** (MHz bis GHz).
-* Die Felder sind nicht mehr eingeschlossen, sondern greifen **weit in den Raum** hinaus.
+* Die Kondensatorplatten werden verkleinert und voneinander entfernt → $C$ nimmt ab.
+* Die Spule wird auf eine Windung und schließlich auf ein gerades Leiterstück reduziert → $L$ nimmt ab.
+* Gemäß der Thomsonschen Gleichung $f = \frac{1}{2\pi\sqrt{LC}}$ steigt die Frequenz dadurch **stark** an (MHz- bis GHz-Bereich).
+* Die Felder sind nicht länger auf kleine Raumbereiche beschränkt, sondern reichen **weit in den Raum** hinein.
 
 {{3}}
-> **Merke:** Ein gerader Leiter, in dem eine hochfrequente elektromagnetische Schwingung stattfindet, heißt **Hertzscher Dipol** (Dipolantenne). Er ist ein **offener Schwingkreis**.
+> **Merke:** Ein gerader Leiter, in dem eine hochfrequente elektromagnetische Schwingung stattfindet, wird als **Hertzscher Dipol** (Dipolantenne) bezeichnet. Er stellt einen **offenen Schwingkreis** dar.
 
 
 ### Der Hertzsche Dipol
 
 --{{0}}--
-Im Dipol schwingen die Elektronen hin und her. An den Enden sammelt sich abwechselnd positive und negative Ladung,
-in der Mitte ist der Strom am größten.
+Im Dipol führen die Elektronen eine hochfrequente Schwingung aus. An den Enden des Leiters sammelt sich abwechselnd
+positive und negative Ladung, während die Stromstärke in der Mitte am größten ist.
 
-Im Dipol schwingen Elektronen hochfrequent hin und her.
+Im Dipol schwingen die Leitungselektronen mit hoher Frequenz entlang des Leiters.
 
-* An den **Enden** kann kein Strom fließen ($I = 0$), dort ist die Ladung bzw. Spannung maximal.
-* In der **Mitte** ist die Stromstärke maximal, die Spannung null.
+* An den **Enden** des Leiters kann kein Strom fließen ($I = 0$). Dort sind Ladung und Spannung maximal.
+* In der **Mitte** ist die Stromstärke maximal und die Spannung null.
 
-Es bildet sich eine **stehende Welle** von Strom und Spannung auf dem Stab:
+Entlang des Leiters bilden sich somit **stehende Wellen** von Stromstärke und Spannung aus:
 
-```ascii
-     Stromverteilung I            Spannungsverteilung U
-
-           ___                    +                 
-         /     \                    \               
-        /       \                     \             
-   ----+---------+----        ----+-----\-----+---- 
-     Ende      Ende              Ende     \   Ende  
-                                            \       
-                                              -     
-     Knoten   Bauch   Knoten     Bauch   Knoten   Bauch
-```
+![Strom- und Spannungsverteilung auf einem Lambda-halbe-Dipol mit Knoten und Bäuchen](img/dipol_verteilung.svg)
 
 {{1}}
-Die **Grundschwingung** stellt sich ein, wenn die Dipollänge genau einer halben Wellenlänge entspricht:
+Die **Grundschwingung** stellt sich ein, wenn die Länge des Dipols einer halben Wellenlänge entspricht:
 
 {{1}}
 $$
@@ -268,159 +227,120 @@ $$
 $$
 
 {{2}}
-**Beispiel:** Für UKW-Radio mit $f = 100\,\text{MHz}$ gilt $\lambda = \frac{c}{f} = 3\,\text{m}$. Der passende $\frac{\lambda}{2}$-Dipol ist also **1,5 m** lang.
+**Beispiel:** Für UKW-Rundfunk mit $f = 100\,\text{MHz}$ ergibt sich $\lambda = \frac{c}{f} = 3\,\text{m}$. Ein abgestimmter $\frac{\lambda}{2}$-Dipol besitzt demnach eine Länge von **1,5 m**.
 
 
 ### Anregung und Nachweis
 
-**Anregung (Sender):** Ein Dipol wird durch **induktive Kopplung** an einen ungedämpften Hochfrequenz-Schwingkreis angeregt. Stimmen Eigenfrequenz des Dipols und Erregerfrequenz überein, liegt **Resonanz** vor – der Dipol schwingt besonders stark.
+**Anregung (Sender):** Der Dipol wird durch **induktive Kopplung** mit einem ungedämpften Hochfrequenz-Schwingkreis angeregt. Stimmen Eigenfrequenz des Dipols und Erregerfrequenz überein, liegt **Resonanz** vor, und der Dipol schwingt mit maximaler Amplitude.
 
 **Nachweis (Empfänger):**
 
-* Ein zweiter, gleich langer Dipol mit einem **Glühlämpchen** in der Mitte (dort ist der Strom am größten) leuchtet auf.
-* Das Lämpchen leuchtet am hellsten, wenn der Empfangsdipol **parallel** zum Sendedipol ausgerichtet ist.
-* Steht der Empfangsdipol **senkrecht** zum Sender, leuchtet das Lämpchen **nicht** → erster Hinweis auf **Polarisation**.
+* Ein zweiter Dipol gleicher Länge enthält in seiner Mitte, wo die Stromstärke maximal ist, ein **Glühlämpchen**. Dieses leuchtet auf, sobald der Empfangsdipol angeregt wird.
+* Die größte Helligkeit wird erreicht, wenn der Empfangsdipol **parallel** zum Sendedipol ausgerichtet ist.
+* Bei **senkrechter** Ausrichtung zum Sendedipol leuchtet das Lämpchen **nicht**. Dies ist ein erster Hinweis auf die **Polarisation** der Strahlung.
 
 {{1}}
-**Frage:** Ein Empfangsdipol soll auf einen Sender mit $f = 500\,\text{MHz}$ abgestimmt werden. Wie lang muss er sein?
+**Aufgabe:** Ein Empfangsdipol soll auf einen Sender mit $f = 500\,\text{MHz}$ abgestimmt werden. Welche Länge muss er besitzen?
 
 {{1}}
 [( )] 60 cm
 [(X)] 30 cm
 [( )] 15 cm
 [( )] 1,5 m
-[[?]] Berechne zuerst $\lambda = \frac{c}{f}$.
+[[?]] Berechnen Sie zunächst die Wellenlänge $\lambda = \frac{c}{f}$.
 ****************************************
-$\lambda = \frac{3 \cdot 10^8\,\text{m/s}}{5 \cdot 10^8\,\text{Hz}} = 0{,}6\,\text{m}$, also $l = \frac{\lambda}{2} = 0{,}3\,\text{m} = 30\,\text{cm}$.
+$\lambda = \frac{3 \cdot 10^8\,\text{m/s}}{5 \cdot 10^8\,\text{Hz}} = 0{,}6\,\text{m}$, folglich $l = \frac{\lambda}{2} = 0{,}3\,\text{m} = 30\,\text{cm}$.
 ****************************************
 
 
 ## 3. Entstehung elektromagnetischer Wellen
 
 --{{0}}--
-Jetzt zum Kern: Wie löst sich ein Feld vom Dipol ab und wandert in den Raum? Die Antwort hat James Clerk Maxwell
-schon um 1864 theoretisch gegeben – Hertz hat sie erst über zwanzig Jahre später experimentell bestätigt.
+Im Mittelpunkt dieses Abschnitts steht die Frage, wie sich ein Feld vom Dipol löst und in den Raum ausbreitet.
+James Clerk Maxwell beantwortete diese Frage um 1864 theoretisch; der experimentelle Nachweis gelang Heinrich Hertz mehr als zwei Jahrzehnte später.
 
 ### Die Grundidee von Maxwell
 
-James Clerk Maxwell (1831–1879) fasste alle Gesetze der Elektrodynamik in vier Gleichungen zusammen. Für uns sind zwei Aussagen entscheidend:
+James Clerk Maxwell (1831–1879) fasste die Gesetze der Elektrodynamik in vier Gleichungen zusammen. Für die Entstehung elektromagnetischer Wellen sind zwei Aussagen wesentlich:
 
-| | Aussage | bekannt als |
+| | Aussage | Bezeichnung |
 |---|---|---|
-| **1** | Ein sich **zeitlich änderndes Magnetfeld** erzeugt ein elektrisches Wirbelfeld. | Induktion (Faraday) |
-| **2** | Ein sich **zeitlich änderndes elektrisches Feld** erzeugt ein magnetisches Wirbelfeld. | Maxwells Ergänzung („Verschiebungsstrom“) |
+| **1** | Ein sich **zeitlich änderndes Magnetfeld** erzeugt ein elektrisches Wirbelfeld. | Induktionsgesetz (Faraday) |
+| **2** | Ein sich **zeitlich änderndes elektrisches Feld** erzeugt ein magnetisches Wirbelfeld. | Maxwellsche Ergänzung („Verschiebungsstrom“) |
 
 {{1}}
-> **Konsequenz:** Die beiden Felder können sich **gegenseitig erzeugen** – ganz ohne Ladungen oder Leiter. Ein einmal entstandenes, sich änderndes Feld „zieht“ das andere nach sich und breitet sich so im Raum aus.
+> **Folgerung:** Elektrische und magnetische Felder können sich **wechselseitig erzeugen**, ohne dass Ladungen oder Leiter beteiligt sind. Ein sich änderndes Feld ruft jeweils das andere hervor; auf diese Weise breitet sich die Feldänderung im Raum aus.
 >
-> Diese sich selbst erhaltende Verkettung von $\vec E$- und $\vec B$-Feld heißt **elektromagnetische Welle**.
+> Diese sich selbst erhaltende Verkettung von $\vec E$- und $\vec B$-Feld wird als **elektromagnetische Welle** bezeichnet.
 
 {{2}}
-```ascii
-   E ändert sich ──► erzeugt B ──► B ändert sich ──► erzeugt E ──► ...
-       ▲                                                      │
-       └──────────────────────────────────────────────────────┘
-                      Ausbreitung in den Raum
-```
+![Kreislauf der gegenseitigen Erzeugung von elektrischem und magnetischem Feld](img/maxwell_kreislauf.svg)
 
 
 ### Ablösung der Feldlinien vom Dipol
 
 --{{0}}--
-Betrachten wir nun das elektrische Feld eines schwingenden Dipols in vier Momentaufnahmen.
+Die folgende Abbildung zeigt das elektrische Feld eines schwingenden Dipols in vier aufeinanderfolgenden Phasen.
 
-Die elektrischen Feldlinien verlaufen vom positiv zum negativ geladenen Ende des Dipols. Wie sie sich ablösen, zeigt die Abfolge:
+Die elektrischen Feldlinien verlaufen vom positiv zum negativ geladenen Ende des Dipols. Ihre Ablösung erfolgt in vier Phasen:
+
+![Ablösung der elektrischen Feldlinien vom Hertzschen Dipol in vier Phasen](img/feldabloesung.svg)
 
 {{1}}
-**① Aufbau:** Die Ladungen trennen sich, die Feldlinien wachsen nach außen.
+**① Ladungstrennung:** Die Ladungen werden getrennt, und das elektrische Feld breitet sich nach außen aus.
 
 {{2}}
-**② Maximale Ladungstrennung:** Das Feld hat sich weit in den Raum ausgedehnt. Da es sich mit endlicher Geschwindigkeit $c$ ausbreitet, „wissen“ die äußeren Bereiche noch nichts von der nächsten Änderung.
+**② Maximale Ladungstrennung:** Das Feld hat sich weit in den Raum ausgedehnt. Da sich Feldänderungen nur mit der endlichen Geschwindigkeit $c$ ausbreiten, werden die äußeren Bereiche des Feldes von nachfolgenden Änderungen erst verzögert erfasst.
 
 {{3}}
-**③ Rückfluss der Ladungen:** Die Ladungen bewegen sich zurück zur Mitte. Die Feldlinien werden eingeschnürt, die äußeren Teile laufen aber weiter nach außen.
+**③ Rückfluss der Ladungen:** Die Ladungen bewegen sich zur Mitte des Dipols zurück. Die Feldlinien werden in Dipolnähe eingeschnürt, während sich ihre äußeren Teile weiter nach außen bewegen.
 
 {{4}}
-**④ Ablösung:** Die Feldlinien schließen sich zu **geschlossenen Schleifen** und lösen sich vom Dipol. Gleichzeitig baut sich mit umgekehrter Polung das nächste Feld auf.
-
-{{4}}
-```ascii
-          ___           ___
-        /     \       /     \
-       |   _   |  +  |   _   |
-       |  / \  |  |  |  / \  |      geschlossene E-Feldlinien
-       |  \_/  |  |  |  \_/  |      wandern nach außen
-        \_____/   |   \_____/
-                  -
-               Dipol
-```
+**④ Ablösung:** Die Feldlinien schließen sich zu **geschlossenen Feldlinien** und lösen sich vom Dipol. Zugleich baut sich mit umgekehrter Polung das Feld der nächsten Halbperiode auf.
 
 {{5}}
-Das magnetische Feld umgibt den Dipol als **konzentrische Kreise** (wie um jeden stromdurchflossenen Leiter) und löst sich ebenfalls ab. Es steht **senkrecht** auf den elektrischen Feldlinien.
+Das magnetische Feld umgibt den Dipol in Form **konzentrischer Kreise**, wie bei jedem stromdurchflossenen Leiter, und löst sich ebenfalls ab. Es steht **senkrecht** auf den elektrischen Feldlinien.
 
 
 ### Nahfeld und Fernfeld
 
-* **Nahfeld** (Abstand $r \lesssim \lambda$): $\vec E$ und $\vec B$ sind um $90°$ phasenverschoben – wie $U$ und $I$ im Schwingkreis. Die Energie pendelt größtenteils zwischen Dipol und Umgebung hin und her.
-* **Fernfeld** (Abstand $r \gg \lambda$): $\vec E$ und $\vec B$ schwingen **in Phase**. Die Energie wird dauerhaft abgestrahlt – das ist die eigentliche elektromagnetische Welle.
+* **Nahfeld** (Abstand $r \lesssim \lambda$): $\vec E$ und $\vec B$ sind um $90°$ phasenverschoben – analog zu $U$ und $I$ im Schwingkreis. Die Energie pendelt überwiegend zwischen Dipol und Umgebung hin und her.
+* **Fernfeld** (Abstand $r \gg \lambda$): $\vec E$ und $\vec B$ schwingen **in Phase**. Die Energie wird dauerhaft abgestrahlt; es liegt die eigentliche elektromagnetische Welle vor.
 
 {{1}}
-**Abstrahlcharakteristik:** Ein Dipol strahlt **senkrecht** zu seiner Achse am stärksten ab. In Richtung der Dipolachse wird **keine** Energie abgestrahlt.
+**Abstrahlcharakteristik:** Ein Dipol strahlt **senkrecht** zu seiner Achse am stärksten ab. In Richtung der Dipolachse erfolgt **keine** Abstrahlung.
 
 {{1}}
-```ascii
-                   Dipolachse
-                       |
-             .--.      |      .--.
-           /      \    |    /      \
-          |  stark |   +   | stark  |      ◄── Abstrahlung
-           \      /    |    \      /           senkrecht zur Achse
-             '--'      |      '--'             am größten
-                       |
-                  (keine Abstrahlung
-                   entlang der Achse)
-```
+![Abstrahlcharakteristik eines Hertzschen Dipols: maximale Abstrahlung senkrecht zur Achse, keine Abstrahlung entlang der Achse](img/abstrahlcharakteristik.svg)
 
 {{2}}
-**Frage:** Welche Voraussetzungen sind nötig, damit eine elektromagnetische Welle entsteht? (Mehrfachauswahl)
+**Frage:** Welche Voraussetzungen müssen für die Entstehung einer elektromagnetischen Welle erfüllt sein? (Mehrfachauswahl)
 
 {{2}}
-[[X]] Es müssen sich elektrische bzw. magnetische Felder zeitlich ändern.
-[[X]] Ladungen müssen beschleunigt bewegt werden (z. B. schwingen).
+[[X]] Elektrische bzw. magnetische Felder müssen sich zeitlich ändern.
+[[X]] Ladungen müssen beschleunigt bewegt werden (z. B. durch Schwingung).
 [[ ]] Es muss ein Medium (z. B. Luft) vorhanden sein.
 [[ ]] Es muss ein konstanter Gleichstrom fließen.
 ****************************************
-EM-Wellen entstehen durch **beschleunigte Ladungen** bzw. sich zeitlich **ändernde Felder**. Ein konstanter Gleichstrom erzeugt nur ein statisches Magnetfeld. Ein Medium ist **nicht** erforderlich.
+Elektromagnetische Wellen entstehen durch **beschleunigte Ladungen** bzw. zeitlich **veränderliche Felder**. Ein konstanter Gleichstrom erzeugt lediglich ein statisches Magnetfeld. Ein Medium ist **nicht** erforderlich.
 ****************************************
 
 
-## 4. Form und Struktur einer EM-Welle
+## 4. Form und Struktur einer elektromagnetischen Welle
 
 --{{0}}--
-Wie sieht eine elektromagnetische Welle im Fernfeld aus? Wir betrachten eine Momentaufnahme entlang der Ausbreitungsrichtung.
+Im Folgenden wird die Struktur einer elektromagnetischen Welle im Fernfeld betrachtet. Die Abbildung zeigt eine Momentaufnahme entlang der Ausbreitungsrichtung.
 
 Im Fernfeld eines Dipols lässt sich die Welle als **ebene, harmonische Welle** beschreiben:
 
-```ascii
-        E (y-Richtung)
-        ^
-        |    _               _
-        |  /   \           /   \
-        | /     \         /     \
-  ------+--------\-------/-------\--------> x  (Ausbreitungsrichtung c)
-       /|         \     /         \
-      / |          \_ _/           \_ _/
-     /  
-    /    ~~ B schwingt in z-Richtung (senkrecht zu E und c), in Phase mit E ~~
-   z
-  B
-```
+![Momentaufnahme einer elektromagnetischen Welle: E-Feld in y-Richtung, B-Feld in z-Richtung, Ausbreitung in x-Richtung](img/em_welle.svg)
 
-> **Merke – Struktur einer EM-Welle:**
+> **Merke – Struktur einer elektromagnetischen Welle:**
 >
 > 1. Eine elektromagnetische Welle ist eine **Transversalwelle**.
-> 2. Elektrischer Feldvektor $\vec E$, magnetischer Feldvektor $\vec B$ und Ausbreitungsrichtung $\vec c$ stehen **paarweise senkrecht** aufeinander (Rechtssystem).
-> 3. $\vec E$ und $\vec B$ schwingen im Fernfeld **in Phase** (gleichzeitig maximal und gleichzeitig null).
+> 2. Elektrischer Feldvektor $\vec E$, magnetischer Feldvektor $\vec B$ und Ausbreitungsrichtung $\vec c$ stehen **paarweise senkrecht** aufeinander und bilden ein Rechtssystem.
+> 3. $\vec E$ und $\vec B$ schwingen im Fernfeld **in Phase**, d. h. sie erreichen gleichzeitig ihre Maximal- und Nullwerte.
 > 4. Für die Beträge gilt: $E = c \cdot B$.
 
 
@@ -434,37 +354,37 @@ E(x,t) = E_{max} \cdot \sin\left(2\pi \left(\frac{t}{T} - \frac{x}{\lambda}\righ
 B(x,t) = B_{max} \cdot \sin\left(2\pi \left(\frac{t}{T} - \frac{x}{\lambda}\right)\right)
 $$
 
-Dabei gilt:
+Dabei bezeichnen:
 
 | Größe | Bedeutung |
 |---|---|
 | $\lambda$ | Wellenlänge: Abstand zweier benachbarter Punkte gleicher Phase |
-| $T$ | Periodendauer der Schwingung (bestimmt durch den Sender) |
+| $T$ | Periodendauer der Schwingung (durch den Sender vorgegeben) |
 | $f = \frac{1}{T}$ | Frequenz |
 | $E_{max}$, $B_{max}$ | Amplituden der Feldstärken |
 
 
 ### Polarisation
 
-Bei der Dipolstrahlung schwingt der $\vec E$-Vektor immer **parallel zur Dipolachse**. Die Welle ist **linear polarisiert**.
+Bei der Dipolstrahlung schwingt der Vektor $\vec E$ stets **parallel zur Dipolachse**. Die Welle ist somit **linear polarisiert**.
 
-* Die Ebene, in der $\vec E$ schwingt, heißt **Schwingungsebene**.
-* Ein Empfangsdipol empfängt nur, wenn er (eine Komponente) **parallel** zu $\vec E$ hat.
-* Ein **Metallgitter** aus parallelen Stäben lässt die Welle nur durch, wenn $\vec E$ **senkrecht** zu den Stäben schwingt. (Parallel zu den Stäben werden die Elektronen in Bewegung versetzt, die Energie wird absorbiert bzw. reflektiert.)
+* Die Ebene, in der $\vec E$ schwingt, wird als **Schwingungsebene** bezeichnet.
+* Ein Empfangsdipol wird nur angeregt, wenn er eine Komponente **parallel** zu $\vec E$ aufweist.
+* Ein **Metallgitter** aus parallelen Stäben lässt die Welle nur dann passieren, wenn $\vec E$ **senkrecht** zu den Stäben schwingt. Bei paralleler Ausrichtung werden die Elektronen in den Stäben zu Schwingungen angeregt; die Energie der Welle wird absorbiert bzw. reflektiert.
 
 {{1}}
-> **Polarisierbarkeit ist ein Nachweis für Transversalwellen.** Longitudinalwellen (z. B. Schall in Luft) lassen sich nicht polarisieren.
+> **Die Polarisierbarkeit ist ein Nachweis für Transversalwellen.** Longitudinalwellen, beispielsweise Schallwellen in Luft, lassen sich nicht polarisieren.
 
 {{2}}
-**Frage:** Ein Sender hat einen senkrecht stehenden Dipol. Wie muss ein Empfangsdipol ausgerichtet sein, um maximal zu empfangen?
+**Frage:** Ein Sender besitzt einen senkrecht stehenden Dipol. Wie ist ein Empfangsdipol auszurichten, um maximalen Empfang zu erzielen?
 
 {{2}}
 [(X)] senkrecht (parallel zum Sendedipol)
 [( )] waagerecht (senkrecht zum Sendedipol)
-[( )] unter 45°
-[( )] Die Ausrichtung spielt keine Rolle.
+[( )] unter einem Winkel von 45°
+[( )] Die Ausrichtung ist ohne Bedeutung.
 ****************************************
-$\vec E$ schwingt parallel zur Sendedipolachse, also senkrecht. Ein ebenfalls senkrechter Empfangsdipol wird maximal angeregt.
+$\vec E$ schwingt parallel zur Achse des Sendedipols, also senkrecht. Ein ebenfalls senkrecht ausgerichteter Empfangsdipol wird daher maximal angeregt.
 ****************************************
 
 
@@ -473,10 +393,10 @@ $\vec E$ schwingt parallel zur Sendedipolachse, also senkrecht. Ein ebenfalls se
 ### Ausbreitungsgeschwindigkeit
 
 --{{0}}--
-Maxwell konnte aus seinen Gleichungen die Geschwindigkeit der Welle berechnen – und stellte fest, dass sie genau mit der
-damals bekannten Lichtgeschwindigkeit übereinstimmt. Daraus schloss er: Licht ist eine elektromagnetische Welle.
+Maxwell berechnete aus seinen Gleichungen die Ausbreitungsgeschwindigkeit elektromagnetischer Wellen. Der Wert stimmte mit der
+damals bekannten Lichtgeschwindigkeit überein. Maxwell folgerte daraus, dass Licht eine elektromagnetische Welle ist.
 
-Maxwell berechnete die Ausbreitungsgeschwindigkeit aus zwei Naturkonstanten:
+Die Ausbreitungsgeschwindigkeit ergibt sich aus zwei Naturkonstanten:
 
 $$
 \boxed{c = \frac{1}{\sqrt{\varepsilon_0 \cdot \mu_0}}}
@@ -502,20 +422,20 @@ $$
 \boxed{c = \lambda \cdot f}
 $$
 
-* Die **Frequenz** $f$ wird vom **Sender** festgelegt und ändert sich bei der Ausbreitung nicht.
+* Die **Frequenz** $f$ wird durch den **Sender** festgelegt und bleibt während der Ausbreitung unverändert.
 * Die **Wellenlänge** $\lambda$ ergibt sich aus Frequenz und Ausbreitungsgeschwindigkeit.
 
-**In Materie** ist die Ausbreitungsgeschwindigkeit kleiner:
+**In Materie** ist die Ausbreitungsgeschwindigkeit geringer:
 
 $$
 c = \frac{c_0}{n} \qquad (n: \text{Brechzahl, z. B. } n_{Glas} \approx 1{,}5)
 $$
 
 {{1}}
-**Kein Medium nötig!** Anders als Schall- oder Wasserwellen brauchen elektromagnetische Wellen **keinen Träger**. Sie breiten sich auch im Vakuum aus – deshalb erreicht uns das Licht der Sonne durch den leeren Weltraum.
+**Kein Ausbreitungsmedium erforderlich:** Im Gegensatz zu Schall- oder Wasserwellen benötigen elektromagnetische Wellen **keinen Träger**. Sie breiten sich auch im Vakuum aus. Aus diesem Grund erreicht das Sonnenlicht die Erde durch den nahezu leeren Weltraum.
 
 {{2}}
-**Übung:** Ein WLAN-Router sendet mit $f = 2{,}4\,\text{GHz}$. Wie groß ist die Wellenlänge?
+**Aufgabe:** Ein WLAN-Router sendet mit $f = 2{,}4\,\text{GHz}$. Bestimmen Sie die Wellenlänge.
 
 {{2}}
 [( )] 1,25 m
@@ -527,7 +447,7 @@ $\lambda = \frac{c}{f} = \frac{3 \cdot 10^8\,\text{m/s}}{2{,}4 \cdot 10^9\,\text
 ****************************************
 
 
-### Interaktiv: Wellenlängen-Rechner
+### Interaktiv: Berechnung der Wellenlänge
 
 Frequenz $f$ in MHz: <script input="range" input-always-active value="100" min="1" max="10000" step="1" default="100" output="f">@input</script>
 
@@ -537,7 +457,7 @@ let lambda = 3e8 / f;
 lambda >= 1 ? lambda.toFixed(2) + " m" : (lambda * 100).toFixed(2) + " cm"
 </script>
 
-Länge eines passenden λ/2-Dipols: <script>
+Länge eines abgestimmten λ/2-Dipols: <script>
 let f = @input(`f`) * 1e6;
 let l = 3e8 / f / 2;
 l >= 1 ? l.toFixed(2) + " m" : (l * 100).toFixed(2) + " cm"
@@ -546,92 +466,77 @@ l >= 1 ? l.toFixed(2) + " m" : (l * 100).toFixed(2) + " cm"
 
 ### Energietransport
 
-Eine elektromagnetische Welle transportiert **Energie**, aber **keine Materie**.
+Elektromagnetische Wellen transportieren **Energie**, jedoch **keine Materie**.
 
 * Die Energie ist zu gleichen Teilen im elektrischen und im magnetischen Feld gespeichert.
-* Mit zunehmender Entfernung vom Sender verteilt sich die Energie auf eine immer größere Fläche → die **Intensität nimmt ab** (bei kugelförmiger Ausbreitung $I \sim \frac{1}{r^2}$).
+* Mit zunehmendem Abstand vom Sender verteilt sich die Energie auf eine immer größere Fläche. Die **Intensität nimmt daher ab**; bei kugelförmiger Ausbreitung gilt $I \sim \frac{1}{r^2}$.
 
 {{1}}
-**Anwendungen:** Rundfunk, Mobilfunk, WLAN, Bluetooth, Mikrowellenherd, Radar, GPS, Satellitenkommunikation …
+**Anwendungen:** Rundfunk, Mobilfunk, WLAN, Bluetooth, Mikrowellengerät, Radar, GPS, Satellitenkommunikation.
 
 
 ## 6. Eigenschaften elektromagnetischer Wellen
 
 --{{0}}--
-Wenn elektromagnetische Strahlung wirklich eine Welle ist, muss sie alle typischen Welleneigenschaften zeigen.
-Genau das hat Heinrich Hertz 1887 und 1888 experimentell nachgewiesen.
+Handelt es sich bei der Dipolstrahlung tatsächlich um eine Welle, so muss sie alle typischen Welleneigenschaften aufweisen.
+Diesen Nachweis erbrachte Heinrich Hertz in den Jahren 1887 und 1888.
 
-Heinrich Hertz wies 1887/88 nach, dass sich die Strahlung des Dipols genauso verhält wie Licht. Heute zeigt man das im Unterricht meist mit **Mikrowellen** ($\lambda \approx 3\,\text{cm}$, $f \approx 10\,\text{GHz}$), weil die Wellenlänge handlich ist.
+Heinrich Hertz wies 1887/88 nach, dass sich die Strahlung des Dipols in gleicher Weise verhält wie Licht. Im Unterricht werden hierfür üblicherweise **Mikrowellen** ($\lambda \approx 3\,\text{cm}$, $f \approx 10\,\text{GHz}$) verwendet, da ihre Wellenlänge Experimente im Labormaßstab ermöglicht.
 
 **Versuchsaufbau:**
 
-```ascii
-   +---------+                                  +-----------+
-   | Klystron|===>  Hornantenne  ~~~~~~~~~~~~>   | Empfangs- |----> Messgerät
-   | (Sender)|                                  | diode     |
-   +---------+                                  +-----------+
-```
+![Versuchsaufbau mit Mikrowellensender, Hornantennen, Empfangsdiode und Messgerät](img/mikrowellen_aufbau.svg)
 
 
 ### Reflexion
 
 * Mikrowellen werden an **Metallplatten** reflektiert.
-* Es gilt das **Reflexionsgesetz**: Einfallswinkel = Reflexionswinkel ($\alpha = \alpha'$).
+* Es gilt das **Reflexionsgesetz**: Einfallswinkel und Reflexionswinkel sind gleich ($\alpha = \alpha'$).
 
 {{1}}
-**Anwendung:** Radar, Parabolantennen (Satellitenschüssel), Abschirmung im Mikrowellenherd (Metallgitter in der Tür!).
+**Anwendungen:** Radar, Parabolantennen, Abschirmung im Mikrowellengerät (Metallgitter in der Gerätetür).
 
 
 ### Brechung
 
-* Beim Übergang in ein anderes Medium (z. B. ein Prisma aus Paraffin oder Kunststoff) ändern Mikrowellen ihre Richtung.
+* Beim Übergang in ein anderes Medium, beispielsweise in ein Prisma aus Paraffin oder Kunststoff, ändern Mikrowellen ihre Ausbreitungsrichtung.
 * Es gilt das **Brechungsgesetz**: $\frac{\sin\alpha}{\sin\beta} = \frac{c_1}{c_2}$.
-* Eine **Paraffinlinse** kann Mikrowellen bündeln – genau wie eine Glaslinse Licht.
+* Mit einer **Paraffinlinse** lassen sich Mikrowellen bündeln, analog zur Bündelung von Licht durch eine Glaslinse.
 
 
 ### Beugung
 
 * Hinter einem **Spalt** oder an einer **Kante** breiten sich die Wellen auch in den geometrischen Schattenraum aus.
-* Die Beugung ist besonders deutlich, wenn die Spaltbreite in der Größenordnung der Wellenlänge liegt.
+* Die Beugung ist besonders ausgeprägt, wenn die Spaltbreite in der Größenordnung der Wellenlänge liegt.
 
 {{1}}
-**Alltag:** Langwellen-Radio empfängt man auch hinter Bergen und Gebäuden – die Wellen werden um Hindernisse gebeugt. Bei hohen Frequenzen (kleiner Wellenlänge) ist das kaum der Fall.
+**Beispiel:** Langwellensender können auch hinter Bergen und Gebäuden empfangen werden, da die Wellen an Hindernissen gebeugt werden. Bei hohen Frequenzen und entsprechend kleinen Wellenlängen ist dieser Effekt nur gering.
 
 
 ### Interferenz und stehende Wellen
 
 **Interferenz am Doppelspalt:** Hinter einem Doppelspalt registriert der Empfänger abwechselnd **Maxima** (konstruktive Interferenz) und **Minima** (destruktive Interferenz).
 
-**Stehende Wellen:** Werden Mikrowellen an einer Metallplatte senkrecht reflektiert, überlagern sich hinlaufende und reflektierte Welle zu einer **stehenden Welle**.
+**Stehende Wellen:** Werden Mikrowellen senkrecht an einer Metallplatte reflektiert, überlagern sich einlaufende und reflektierte Welle zu einer **stehenden Welle**.
 
-```ascii
-  Sender  ~~~~>                                         ||
-          <~~~~                                         || Metall-
-                                                        || platte
-   E-Feld:   _       _       _       _       _          ||
-            / \     / \     / \     / \     / \         ||
-          -+---+---+---+---+---+---+---+---+---+--------||
-            \_/     \_/     \_/     \_/     \_/         ||
-           Bauch  Knoten
-           |<--- λ/2 --->|
-```
+![Stehende elektromagnetische Welle vor einer Metallplatte mit Knoten, Bäuchen und dem Knotenabstand Lambda halbe](img/stehende_welle.svg)
 
 {{1}}
-> **Wellenlängenmessung:** Der Abstand zweier benachbarter Knoten (oder Bäuche) beträgt $\frac{\lambda}{2}$.
+> **Bestimmung der Wellenlänge:** Der Abstand zweier benachbarter Knoten (bzw. Bäuche) beträgt $\frac{\lambda}{2}$.
 >
-> Misst man mit der Empfangsdiode z. B. einen Knotenabstand von $d = 1{,}5\,\text{cm}$, dann ist $\lambda = 2d = 3\,\text{cm}$.
+> Wird mit der Empfangsdiode beispielsweise ein Knotenabstand von $d = 1{,}5\,\text{cm}$ gemessen, so gilt $\lambda = 2d = 3\,\text{cm}$.
 >
-> Mit der bekannten Frequenz lässt sich so sogar $c = \lambda \cdot f$ bestimmen. Hertz hat auf diese Weise gezeigt, dass seine Wellen mit Lichtgeschwindigkeit laufen.
+> Bei bekannter Frequenz lässt sich daraus mit $c = \lambda \cdot f$ die Ausbreitungsgeschwindigkeit bestimmen. Auf diese Weise zeigte Hertz, dass sich die von ihm erzeugten Wellen mit Lichtgeschwindigkeit ausbreiten.
 
 {{2}}
-**Übung:** Bei einer stehenden Mikrowelle misst du über **fünf** aufeinanderfolgende Knotenabstände eine Strecke von $7{,}0\,\text{cm}$. Die Frequenz beträgt $f = 10{,}7\,\text{GHz}$. Welcher Wert ergibt sich für $c$?
+**Aufgabe:** Bei einer stehenden Mikrowelle wird über **fünf** aufeinanderfolgende Knotenabstände eine Strecke von $7{,}0\,\text{cm}$ gemessen. Die Frequenz beträgt $f = 10{,}7\,\text{GHz}$. Welcher Wert ergibt sich für die Ausbreitungsgeschwindigkeit $c$?
 
 {{2}}
 [( )] $1{,}5 \cdot 10^8\,\frac{\text{m}}{\text{s}}$
 [(X)] $3{,}0 \cdot 10^8\,\frac{\text{m}}{\text{s}}$
 [( )] $7{,}5 \cdot 10^8\,\frac{\text{m}}{\text{s}}$
 [( )] $6{,}0 \cdot 10^8\,\frac{\text{m}}{\text{s}}$
-[[?]] Ein Knotenabstand ist $\frac{\lambda}{2}$.
+[[?]] Ein Knotenabstand entspricht $\frac{\lambda}{2}$.
 ****************************************
 $5 \cdot \frac{\lambda}{2} = 7{,}0\,\text{cm} \Rightarrow \frac{\lambda}{2} = 1{,}4\,\text{cm} \Rightarrow \lambda = 2{,}8\,\text{cm}$
 
@@ -641,20 +546,20 @@ $c = \lambda \cdot f = 0{,}028\,\text{m} \cdot 10{,}7 \cdot 10^9\,\text{Hz} \app
 
 ### Polarisation und Absorption
 
-**Polarisation:** Ein Metallgitter zwischen Sender und Empfänger wird gedreht:
+**Polarisation:** Zwischen Sender und Empfänger wird ein Metallgitter gedreht:
 
-| Stellung der Gitterstäbe zu $\vec E$ | Beobachtung |
+| Ausrichtung der Gitterstäbe relativ zu $\vec E$ | Beobachtung |
 |---|---|
-| parallel | kein Empfang (Welle wird absorbiert/reflektiert) |
-| senkrecht | voller Empfang |
-| dazwischen | teilweiser Empfang |
+| parallel | kein Empfang (Welle wird absorbiert bzw. reflektiert) |
+| senkrecht | maximaler Empfang |
+| dazwischen | verminderter Empfang |
 
-**Absorption:** Wasser absorbiert Mikrowellen stark. Die Wassermoleküle (Dipole) werden zum Schwingen angeregt, die Energie wird in thermische Energie umgewandelt → **Mikrowellenherd** ($f = 2{,}45\,\text{GHz}$).
+**Absorption:** Wasser absorbiert Mikrowellen stark. Die Wassermoleküle sind elektrische Dipole und werden durch das Wechselfeld zu Drehschwingungen angeregt. Die Energie der Welle wird dabei in thermische Energie umgewandelt. Dieses Prinzip nutzt das **Mikrowellengerät** ($f = 2{,}45\,\text{GHz}$).
 
 
 ### Zusammenfassung der Eigenschaften
 
-> **Merke:** Elektromagnetische Wellen zeigen alle typischen Welleneigenschaften:
+> **Merke:** Elektromagnetische Wellen zeigen sämtliche typischen Welleneigenschaften:
 >
 > | Eigenschaft | Nachweis |
 > |---|---|
@@ -662,67 +567,57 @@ $c = \lambda \cdot f = 0{,}028\,\text{m} \cdot 10{,}7 \cdot 10^9\,\text{Hz} \app
 > | Brechung | Paraffinprisma, Brechungsgesetz |
 > | Beugung | Spalt, Kante |
 > | Interferenz | Doppelspalt, stehende Wellen |
-> | Polarisation | Metallgitter, Dipolausrichtung → **Transversalwelle** |
+> | Polarisation | Metallgitter, Ausrichtung des Dipols → **Transversalwelle** |
 > | Absorption | Wasser, Metall |
 
-**Frage:** Welches Experiment beweist, dass elektromagnetische Wellen **Transversalwellen** sind?
+**Frage:** Welches Experiment belegt, dass elektromagnetische Wellen **Transversalwellen** sind?
 
 [( )] Reflexion an einer Metallplatte
 [( )] Beugung am Spalt
 [(X)] Polarisation mit einem Metallgitter
 [( )] Interferenz am Doppelspalt
 ****************************************
-Reflexion, Beugung und Interferenz zeigen alle Wellen – auch longitudinale. Nur **Transversalwellen** lassen sich polarisieren.
+Reflexion, Beugung und Interferenz treten bei allen Wellen auf, also auch bei Longitudinalwellen. Polarisierbar sind hingegen ausschließlich **Transversalwellen**.
 ****************************************
 
 
 ## 7. Ausblick: Das elektromagnetische Spektrum
 
 --{{0}}--
-Radiowellen, Mikrowellen, Licht und Röntgenstrahlung sind physikalisch dasselbe: elektromagnetische Wellen.
-Sie unterscheiden sich nur in Frequenz und Wellenlänge – und damit darin, wie sie entstehen und wie sie mit Materie wechselwirken.
+Radiowellen, Mikrowellen, Licht und Röntgenstrahlung sind physikalisch gleichartig: Es handelt sich jeweils um elektromagnetische Wellen.
+Sie unterscheiden sich ausschließlich in Frequenz und Wellenlänge und damit in ihrer Entstehung sowie in ihrer Wechselwirkung mit Materie.
 
-Alle elektromagnetischen Wellen haben dieselbe Natur und breiten sich im Vakuum mit $c$ aus. Sie unterscheiden sich nur durch **Frequenz** bzw. **Wellenlänge**. Die Gesamtheit aller EM-Wellen bildet das **elektromagnetische Spektrum**.
+Alle elektromagnetischen Wellen sind physikalisch gleichartig und breiten sich im Vakuum mit der Geschwindigkeit $c$ aus. Sie unterscheiden sich lediglich in **Frequenz** und **Wellenlänge**. Die Gesamtheit aller elektromagnetischen Wellen wird als **elektromagnetisches Spektrum** bezeichnet.
 
-```ascii
-  Wellenlänge λ:
-  1 km    1 m    1 mm    1 µm        1 nm       1 pm
-   |-------|-------|-------|-----------|----------|
-   | Radio-|Mikro- |Infra- |V|  UV  |  Röntgen | Gamma
-   | wellen|wellen |rot    |I|      |          |
-   |       |       |       |S|      |          |
-  ---------------------------------------------------->
-  kleine Frequenz,                       große Frequenz,
-  geringe Energie                        hohe Energie
-```
+![Das elektromagnetische Spektrum von Radiowellen bis Gammastrahlung mit vergrößertem Bereich des sichtbaren Lichts](img/spektrum.svg)
 
 | Bereich | Wellenlänge (ca.) | Frequenz (ca.) | Entstehung | Anwendung / Vorkommen |
 |---|---|---|---|---|
 | **Radiowellen** | > 1 m | < 300 MHz | Schwingkreise, Antennen | Rundfunk, Funk, MRT |
-| **Mikrowellen** | 1 mm – 1 m | 300 MHz – 300 GHz | Klystron, Magnetron, Halbleiter | Mobilfunk, WLAN, Radar, Mikrowellenherd |
+| **Mikrowellen** | 1 mm – 1 m | 300 MHz – 300 GHz | Klystron, Magnetron, Halbleiteroszillatoren | Mobilfunk, WLAN, Radar, Mikrowellengerät |
 | **Infrarot (IR)** | 780 nm – 1 mm | 300 GHz – 385 THz | Molekülschwingungen, warme Körper | Wärmebildkamera, Fernbedienung |
 | **sichtbares Licht** | 380 nm – 780 nm | 385 THz – 790 THz | Elektronenübergänge in der Atomhülle | Sehen, Beleuchtung, Laser |
-| **Ultraviolett (UV)** | 10 nm – 380 nm | 790 THz – 30 PHz | Elektronenübergänge, Sonne | Sonnenbräune, Desinfektion, Banknotenprüfung |
-| **Röntgenstrahlung** | 10 pm – 10 nm | $3 \cdot 10^{16}$ – $3 \cdot 10^{19}$ Hz | Abbremsen schneller Elektronen, innere Atomschalen | Medizin, Materialprüfung |
+| **Ultraviolett (UV)** | 10 nm – 380 nm | 790 THz – 30 PHz | Elektronenübergänge, Sonnenstrahlung | Desinfektion, Prüfung von Banknoten |
+| **Röntgenstrahlung** | 10 pm – 10 nm | $3 \cdot 10^{16}$ – $3 \cdot 10^{19}$ Hz | Abbremsung schneller Elektronen, Übergänge in inneren Atomschalen | Medizin, Materialprüfung |
 | **Gammastrahlung** | < 10 pm | > $3 \cdot 10^{19}$ Hz | Atomkerne (radioaktiver Zerfall) | Strahlentherapie, Sterilisation |
 
 {{1}}
-> **Das sichtbare Licht** ist nur ein winziger Ausschnitt des Spektrums – von Violett (≈ 380 nm) bis Rot (≈ 780 nm).
+> **Das sichtbare Licht** umfasst nur einen sehr kleinen Ausschnitt des Spektrums – von Violett (≈ 380 nm) bis Rot (≈ 780 nm).
 
 
 ### Ausblick: Energie und Wirkung
 
 --{{0}}--
-Hier deutet sich schon das nächste große Thema an: die Quantenphysik.
+An dieser Stelle zeichnet sich bereits das folgende Themenfeld ab: die Quantenphysik.
 
-Mit steigender Frequenz nimmt die **Energie** zu, die die Strahlung pro Wechselwirkung an Materie abgeben kann. Das erklärt, warum
+Mit zunehmender Frequenz steigt die **Energie**, die die Strahlung bei einer einzelnen Wechselwirkung an Materie übertragen kann. Dies erklärt, weshalb
 
-* UV-Licht Sonnenbrand verursacht, sichtbares Licht aber nicht,
-* Röntgen- und Gammastrahlung **ionisierend** und damit gesundheitsschädlich sind,
-* Radio- und Mikrowellen „nur“ erwärmen.
+* UV-Strahlung Sonnenbrand hervorruft, sichtbares Licht hingegen nicht,
+* Röntgen- und Gammastrahlung **ionisierend** wirken und daher gesundheitsschädlich sind,
+* Radio- und Mikrowellen lediglich eine Erwärmung bewirken.
 
 {{1}}
-Wie genau dieser Zusammenhang aussieht, klären wir in der **Quantenphysik** mit dem Photoeffekt. Max Planck und Albert Einstein fanden dafür:
+Dieser Zusammenhang wird im Themenfeld **Quantenphysik** anhand des Photoeffekts genauer untersucht. Max Planck und Albert Einstein formulierten dafür die Beziehung:
 
 {{1}}
 $$
@@ -730,7 +625,7 @@ E = h \cdot f \qquad (h = 6{,}626 \cdot 10^{-34}\,\text{Js} \text{: Plancksches 
 $$
 
 {{2}}
-**Frage:** Ordne richtig zu: Welche Strahlung hat die **größte** Wellenlänge?
+**Frage:** Welche der folgenden Strahlungsarten besitzt die **größte** Wellenlänge?
 
 {{2}}
 [( )] UV-Strahlung
@@ -738,17 +633,17 @@ $$
 [(X)] Infrarotstrahlung
 [( )] sichtbares grünes Licht
 ****************************************
-Reihenfolge nach abnehmender Wellenlänge: Infrarot > sichtbares Licht > UV > Röntgen.
+Nach abnehmender Wellenlänge geordnet gilt: Infrarot > sichtbares Licht > UV > Röntgenstrahlung.
 ****************************************
 
 
 ## 8. Abschlusstest
 
-Teste dein Wissen zur gesamten Einheit.
+Überprüfen Sie Ihre Kenntnisse zur gesamten Lerneinheit.
 
-**1. Die Periodendauer eines Schwingkreises beträgt $T$. Wie ändert sie sich, wenn sowohl $L$ als auch $C$ vervierfacht werden?**
+**1. Ein Schwingkreis besitzt die Periodendauer $T$. Wie ändert sich diese, wenn sowohl $L$ als auch $C$ vervierfacht werden?**
 
-[( )] Sie bleibt gleich.
+[( )] Sie bleibt unverändert.
 [( )] Sie verdoppelt sich.
 [(X)] Sie vervierfacht sich.
 [( )] Sie versechzehnfacht sich.
@@ -756,38 +651,38 @@ Teste dein Wissen zur gesamten Einheit.
 $T' = 2\pi\sqrt{4L \cdot 4C} = 2\pi\sqrt{16\,LC} = 4 \cdot 2\pi\sqrt{LC} = 4T$
 ****************************************
 
-**2. Warum strahlt ein geschlossener Schwingkreis kaum elektromagnetische Wellen ab?** (Mehrfachauswahl)
+**2. Weshalb strahlt ein geschlossener Schwingkreis kaum elektromagnetische Wellen ab?** (Mehrfachauswahl)
 
 [[X]] Die Felder sind auf Kondensator und Spule beschränkt.
 [[X]] Die Frequenz ist zu gering.
-[[ ]] Im geschlossenen Schwingkreis gibt es kein Magnetfeld.
-[[ ]] Elektromagnetische Wellen benötigen ein Medium.
+[[ ]] Im geschlossenen Schwingkreis tritt kein Magnetfeld auf.
+[[ ]] Elektromagnetische Wellen benötigen ein Ausbreitungsmedium.
 ****************************************
-Beim geschlossenen Schwingkreis sind die Felder räumlich konzentriert, und $L$ und $C$ sind groß, also ist $f$ klein. Erst beim offenen Schwingkreis (Dipol) greifen die Felder weit in den Raum, und die Frequenz ist hoch.
+Im geschlossenen Schwingkreis sind die Felder räumlich begrenzt. Zudem sind $L$ und $C$ groß, sodass die Frequenz gering ist. Erst im offenen Schwingkreis (Dipol) reichen die Felder weit in den Raum, und die Frequenz ist hinreichend hoch.
 ****************************************
 
-**3. Wo befindet sich beim $\frac{\lambda}{2}$-Dipol in Grundschwingung der Strombauch?**
+**3. An welcher Stelle befindet sich beim $\frac{\lambda}{2}$-Dipol in Grundschwingung der Strombauch?**
 
 [( )] an beiden Enden
 [(X)] in der Mitte
-[( )] bei einem Viertel der Länge
-[( )] Die Stromstärke ist überall gleich.
+[( )] bei einem Viertel der Dipollänge
+[( )] Die Stromstärke ist entlang des Dipols konstant.
 ****************************************
-An den Enden kann kein Strom fließen (Stromknoten). In der Mitte ist die Stromstärke maximal (Strombauch) – dort sitzt beim Empfangsdipol das Glühlämpchen.
+An den Enden kann kein Strom fließen (Stromknoten). In der Mitte ist die Stromstärke maximal (Strombauch). Aus diesem Grund befindet sich das Glühlämpchen des Empfangsdipols an dieser Stelle.
 ****************************************
 
-**4. Welche Aussagen über eine elektromagnetische Welle im Fernfeld sind richtig?** (Mehrfachauswahl)
+**4. Welche Aussagen über eine elektromagnetische Welle im Fernfeld sind zutreffend?** (Mehrfachauswahl)
 
 [[X]] $\vec E$ und $\vec B$ stehen senkrecht aufeinander.
 [[X]] $\vec E$ und $\vec B$ schwingen in Phase.
 [[ ]] $\vec E$ schwingt parallel zur Ausbreitungsrichtung.
-[[X]] Sie ist eine Transversalwelle.
+[[X]] Es handelt sich um eine Transversalwelle.
 [[ ]] Sie benötigt Luft als Ausbreitungsmedium.
 ****************************************
-Im Fernfeld gilt: $\vec E \perp \vec B \perp \vec c$, $\vec E$ und $\vec B$ in Phase, Transversalwelle, kein Medium nötig.
+Im Fernfeld gilt: $\vec E \perp \vec B \perp \vec c$; $\vec E$ und $\vec B$ schwingen in Phase; es handelt sich um eine Transversalwelle, die kein Ausbreitungsmedium benötigt.
 ****************************************
 
-**5. Ein Radiosender strahlt auf der Wellenlänge $\lambda = 3{,}4\,\text{m}$. Welche Frequenz hat er?**
+**5. Ein Rundfunksender strahlt mit der Wellenlänge $\lambda = 3{,}4\,\text{m}$. Welche Frequenz besitzt er?**
 
 [( )] 10,2 MHz
 [(X)] 88,2 MHz
@@ -799,12 +694,12 @@ $f = \frac{c}{\lambda} = \frac{3 \cdot 10^8\,\text{m/s}}{3{,}4\,\text{m}} \appro
 
 **6. Welche Aussage über das elektromagnetische Spektrum ist falsch?**
 
-[( )] Alle EM-Wellen breiten sich im Vakuum gleich schnell aus.
-[(X)] Röntgenstrahlung hat eine größere Wellenlänge als Mikrowellen.
-[( )] Sichtbares Licht liegt zwischen Infrarot und UV.
-[( )] Mit steigender Frequenz sinkt die Wellenlänge.
+[( )] Alle elektromagnetischen Wellen breiten sich im Vakuum mit derselben Geschwindigkeit aus.
+[(X)] Röntgenstrahlung besitzt eine größere Wellenlänge als Mikrowellen.
+[( )] Sichtbares Licht liegt im Spektrum zwischen Infrarot und Ultraviolett.
+[( )] Mit zunehmender Frequenz nimmt die Wellenlänge ab.
 ****************************************
-Röntgenstrahlung hat eine **viel kleinere** Wellenlänge (pm bis nm) als Mikrowellen (mm bis m).
+Röntgenstrahlung besitzt eine **wesentlich kleinere** Wellenlänge (Pikometer- bis Nanometerbereich) als Mikrowellen (Millimeter- bis Meterbereich).
 ****************************************
 
 **7. Wer sagte elektromagnetische Wellen theoretisch voraus, und wer wies sie experimentell nach?**
@@ -814,19 +709,19 @@ Röntgenstrahlung hat eine **viel kleinere** Wellenlänge (pm bis nm) als Mikrow
 [( )] Thomson sagte sie voraus, Faraday wies sie nach.
 [( )] Faraday sagte sie voraus, Maxwell wies sie nach.
 ****************************************
-James Clerk Maxwell sagte EM-Wellen um 1864 aus seinen Gleichungen voraus. Heinrich Hertz erzeugte und wies sie 1886–1888 nach.
+James Clerk Maxwell sagte elektromagnetische Wellen um 1864 auf Grundlage seiner Gleichungen voraus. Heinrich Hertz erzeugte und wies sie in den Jahren 1886 bis 1888 experimentell nach.
 ****************************************
 
 
-### Merkblatt: Das Wichtigste auf einen Blick
+### Übersicht: Die wichtigsten Ergebnisse
 
 | Thema | Kernaussage |
 |---|---|
-| Schwingkreis | Energie pendelt zwischen elektrischem Feld ($\frac{1}{2}CU^2$) und magnetischem Feld ($\frac{1}{2}LI^2$) |
-| Thomson-Gleichung | $T = 2\pi\sqrt{LC}$, $\quad f = \frac{1}{2\pi\sqrt{LC}}$ |
-| Hertzscher Dipol | offener Schwingkreis, Grundschwingung bei $l = \frac{\lambda}{2}$ |
-| Entstehung | sich ändernde $\vec E$- und $\vec B$-Felder erzeugen sich gegenseitig (Maxwell) |
-| Form | Transversalwelle, $\vec E \perp \vec B \perp \vec c$, $\vec E$ und $\vec B$ in Phase |
-| Ausbreitung | $c = \frac{1}{\sqrt{\varepsilon_0\mu_0}} \approx 3 \cdot 10^8\,\frac{\text{m}}{\text{s}}$, $\quad c = \lambda \cdot f$, kein Medium nötig |
+| Schwingkreis | Die Energie wird periodisch zwischen elektrischem Feld ($\frac{1}{2}CU^2$) und magnetischem Feld ($\frac{1}{2}LI^2$) umgewandelt. |
+| Thomsonsche Gleichung | $T = 2\pi\sqrt{LC}$, $\quad f = \frac{1}{2\pi\sqrt{LC}}$ |
+| Hertzscher Dipol | offener Schwingkreis; Grundschwingung bei $l = \frac{\lambda}{2}$ |
+| Entstehung | Zeitlich veränderliche $\vec E$- und $\vec B$-Felder erzeugen sich wechselseitig (Maxwell). |
+| Struktur | Transversalwelle; $\vec E \perp \vec B \perp \vec c$; $\vec E$ und $\vec B$ in Phase |
+| Ausbreitung | $c = \frac{1}{\sqrt{\varepsilon_0\mu_0}} \approx 3 \cdot 10^8\,\frac{\text{m}}{\text{s}}$; $\quad c = \lambda \cdot f$; kein Medium erforderlich |
 | Eigenschaften | Reflexion, Brechung, Beugung, Interferenz, Polarisation, Absorption |
-| Spektrum | Radio – Mikrowellen – IR – Licht – UV – Röntgen – Gamma |
+| Spektrum | Radiowellen – Mikrowellen – Infrarot – sichtbares Licht – UV – Röntgen – Gamma |

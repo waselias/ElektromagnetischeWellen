@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 305" width="800" height="305" role="img" aria-label="Ablösung der elektrischen Feldlinien vom Hertzschen Dipol in vier Phasen">
+<title>Ablösung der elektrischen Feldlinien vom Hertzschen Dipol in vier Phasen</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker>
+<marker id="arrE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fa8"/></marker>
+</defs>
+<rect width="800" height="305" fill="#ffffff"/>
+<g style="font-family:'Helvetica Neue',Arial,sans-serif">
+<line x1="100.0" y1="110.0" x2="100.0" y2="190.0" stroke="#2c3e50" stroke-width="6" stroke-linecap="round"/>
+<text x="114.0" y="102.0" font-size="16" text-anchor="middle" fill="#c0392b" font-weight="bold" >+</text>
+<text x="114.0" y="212.0" font-size="18" text-anchor="middle" fill="#c0392b" font-weight="bold" >−</text>
+<path d="M100.0,110 C130.0,90 130.0,210 100.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M117.5,144 L127.5,144 L122.5,155 z" fill="#c0392b"/>
+<path d="M100.0,110 C155.0,90 155.0,210 100.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M136.25,144 L146.25,144 L141.25,155 z" fill="#c0392b"/>
+<path d="M100.0,110 C70.0,90 70.0,210 100.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M72.5,144 L82.5,144 L77.5,155 z" fill="#c0392b"/>
+<path d="M100.0,110 C45.0,90 45.0,210 100.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M53.75,144 L63.75,144 L58.75,155 z" fill="#c0392b"/>
+<text x="100.0" y="270.0" font-size="13" text-anchor="middle" fill="#2c3e50" font-weight="bold" >① Ladungstrennung:</text>
+<text x="100.0" y="288.0" font-size="12" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >Feld baut sich auf</text>
+<line x1="200.0" y1="40.0" x2="200.0" y2="250.0" stroke="#dddddd" stroke-width="1" />
+<line x1="300.0" y1="110.0" x2="300.0" y2="190.0" stroke="#2c3e50" stroke-width="6" stroke-linecap="round"/>
+<text x="314.0" y="102.0" font-size="16" text-anchor="middle" fill="#c0392b" font-weight="bold" >+</text>
+<text x="314.0" y="212.0" font-size="18" text-anchor="middle" fill="#c0392b" font-weight="bold" >−</text>
+<path d="M300.0,110 C330.0,80 330.0,220 300.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M317.5,144 L327.5,144 L322.5,155 z" fill="#c0392b"/>
+<path d="M300.0,110 C360.0,80 360.0,220 300.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M340.0,144 L350.0,144 L345.0,155 z" fill="#c0392b"/>
+<path d="M300.0,110 C395.0,80 395.0,220 300.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M366.25,144 L376.25,144 L371.25,155 z" fill="#c0392b"/>
+<path d="M300.0,110 C270.0,80 270.0,220 300.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M272.5,144 L282.5,144 L277.5,155 z" fill="#c0392b"/>
+<path d="M300.0,110 C240.0,80 240.0,220 300.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M250.0,144 L260.0,144 L255.0,155 z" fill="#c0392b"/>
+<path d="M300.0,110 C205.0,80 205.0,220 300.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M223.75,144 L233.75,144 L228.75,155 z" fill="#c0392b"/>
+<text x="300.0" y="270.0" font-size="13" text-anchor="middle" fill="#2c3e50" font-weight="bold" >② maximale Ladungs-</text>
+<text x="300.0" y="288.0" font-size="12" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >trennung: Feld weit ausgedehnt</text>
+<line x1="400.0" y1="40.0" x2="400.0" y2="250.0" stroke="#dddddd" stroke-width="1" />
+<line x1="500.0" y1="110.0" x2="500.0" y2="190.0" stroke="#2c3e50" stroke-width="6" stroke-linecap="round"/>
+<text x="514.0" y="142.0" font-size="16" text-anchor="middle" fill="#c0392b" font-weight="bold" >+</text>
+<text x="514.0" y="172.0" font-size="18" text-anchor="middle" fill="#c0392b" font-weight="bold" >−</text>
+<path d="M500.0,136 C518.0,136 512.0,100 545.0,75 C600.0,40 600.0,260 545.0,225 C512.0,200 518.0,164 500.0,164" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M581.25,144 L591.25,144 L586.25,155 z" fill="#c0392b"/>
+<path d="M500.0,136 C482.0,136 488.0,100 455.0,75 C400.0,40 400.0,260 455.0,225 C488.0,200 482.0,164 500.0,164" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M408.75,144 L418.75,144 L413.75,155 z" fill="#c0392b"/>
+<text x="500.0" y="270.0" font-size="13" text-anchor="middle" fill="#2c3e50" font-weight="bold" >③ Ladungen fließen zurück:</text>
+<text x="500.0" y="288.0" font-size="12" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >Feldlinien werden eingeschnürt</text>
+<line x1="600.0" y1="40.0" x2="600.0" y2="250.0" stroke="#dddddd" stroke-width="1" />
+<line x1="700.0" y1="110.0" x2="700.0" y2="190.0" stroke="#2c3e50" stroke-width="6" stroke-linecap="round"/>
+<text x="714.0" y="102.0" font-size="16" text-anchor="middle" fill="#c0392b" font-weight="bold" >−</text>
+<text x="714.0" y="212.0" font-size="18" text-anchor="middle" fill="#c0392b" font-weight="bold" >+</text>
+<ellipse cx="765.0" cy="150" rx="26" ry="75" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M786.0,144 L796.0,144 L791.0,155 z" fill="#c0392b"/>
+<path d="M734.0,156 L744.0,156 L739.0,145 z" fill="#c0392b"/>
+<path d="M700.0,110 C722.0,102 722.0,198 700.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M711.5,156 L721.5,156 L716.5,145 z" fill="#c0392b"/>
+<line x1="758.0" y1="58.0" x2="788.0" y2="58.0" stroke="#7f8c8d" stroke-width="1.5" marker-end="url(#arr)"/>
+<ellipse cx="635.0" cy="150" rx="26" ry="75" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M604.0,144 L614.0,144 L609.0,155 z" fill="#c0392b"/>
+<path d="M656.0,156 L666.0,156 L661.0,145 z" fill="#c0392b"/>
+<path d="M700.0,110 C678.0,102 678.0,198 700.0,190" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M678.5,156 L688.5,156 L683.5,145 z" fill="#c0392b"/>
+<line x1="642.0" y1="58.0" x2="612.0" y2="58.0" stroke="#7f8c8d" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="700.0" y="270.0" font-size="13" text-anchor="middle" fill="#2c3e50" font-weight="bold" >④ Feldlinien schließen sich</text>
+<text x="700.0" y="288.0" font-size="12" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >und lösen sich ab</text>
+</g>
+</svg>

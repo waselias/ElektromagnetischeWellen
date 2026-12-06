@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 315" width="720" height="315" role="img" aria-label="Gegenseitige Erzeugung von elektrischem und magnetischem Feld">
+<title>Gegenseitige Erzeugung von elektrischem und magnetischem Feld</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker>
+<marker id="arrE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fa8"/></marker>
+</defs>
+<rect width="720" height="315" fill="#ffffff"/>
+<g style="font-family:'Helvetica Neue',Arial,sans-serif">
+<rect x="40" y="90" width="230" height="70" rx="12" fill="#c0392b" fill-opacity="0.1" stroke="#c0392b" stroke-width="2"/>
+<text x="155.0" y="121.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold" >zeitlich veränderliches</text>
+<text x="155.0" y="141.0" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="normal" >elektrisches Feld E</text>
+<rect x="450" y="90" width="230" height="70" rx="12" fill="#1f5fa8" fill-opacity="0.1" stroke="#1f5fa8" stroke-width="2"/>
+<text x="565.0" y="121.0" font-size="15" text-anchor="middle" fill="#1f5fa8" font-weight="bold" >zeitlich veränderliches</text>
+<text x="565.0" y="141.0" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="normal" >magnetisches Feld B</text>
+<path d="M200,88 C260,20 460,20 520,88" fill="none" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="360.0" y="30.0" font-size="13" text-anchor="middle" fill="#2c3e50" font-weight="normal" >erzeugt magnetisches Wirbelfeld (Maxwell)</text>
+<path d="M520,162 C460,230 260,230 200,162" fill="none" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="360.0" y="232.0" font-size="13" text-anchor="middle" fill="#2c3e50" font-weight="normal" >erzeugt elektrisches Wirbelfeld (Induktion)</text>
+<line x1="150.0" y1="275.0" x2="570.0" y2="275.0" stroke="#7f8c8d" stroke-width="3" marker-end="url(#arr)"/>
+<text x="360.0" y="300.0" font-size="14" text-anchor="middle" fill="#7f8c8d" font-weight="bold" >gegenseitige Erzeugung → Ausbreitung im Raum mit c</text>
+</g>
+</svg>

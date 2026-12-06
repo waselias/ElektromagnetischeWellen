@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" role="img" aria-label="Versuchsaufbau mit Mikrowellensender und Empfänger">
+<title>Versuchsaufbau mit Mikrowellensender und Empfänger</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker>
+<marker id="arrE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fa8"/></marker>
+</defs>
+<rect width="720" height="200" fill="#ffffff"/>
+<g style="font-family:'Helvetica Neue',Arial,sans-serif">
+<rect x="30" y="75" width="130" height="70" rx="6" fill="#ecf0f1" stroke="#2c3e50" stroke-width="2"/>
+<text x="95.0" y="106.0" font-size="13" text-anchor="middle" fill="#2c3e50" font-weight="bold" >Mikrowellen-</text>
+<text x="95.0" y="124.0" font-size="13" text-anchor="middle" fill="#2c3e50" font-weight="bold" >sender</text>
+<polygon points="160,98 215,70 215,150 160,122" fill="#d5dbdb" stroke="#2c3e50" stroke-width="2"/>
+<text x="188.0" y="172.0" font-size="12" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >Hornantenne</text>
+<path d="M240,80 q12,30 0,60" fill="none" stroke="#c0392b" stroke-width="2" stroke-opacity="0.90"/>
+<path d="M268,80 q12,30 0,60" fill="none" stroke="#c0392b" stroke-width="2" stroke-opacity="0.82"/>
+<path d="M296,80 q12,30 0,60" fill="none" stroke="#c0392b" stroke-width="2" stroke-opacity="0.74"/>
+<path d="M324,80 q12,30 0,60" fill="none" stroke="#c0392b" stroke-width="2" stroke-opacity="0.66"/>
+<path d="M352,80 q12,30 0,60" fill="none" stroke="#c0392b" stroke-width="2" stroke-opacity="0.58"/>
+<path d="M380,80 q12,30 0,60" fill="none" stroke="#c0392b" stroke-width="2" stroke-opacity="0.50"/>
+<path d="M408,80 q12,30 0,60" fill="none" stroke="#c0392b" stroke-width="2" stroke-opacity="0.42"/>
+<line x1="240.0" y1="165.0" x2="420.0" y2="165.0" stroke="#7f8c8d" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="330.0" y="185.0" font-size="13" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >λ ≈ 3 cm, f ≈ 10 GHz</text>
+<polygon points="505,98 450,70 450,150 505,122" fill="#d5dbdb" stroke="#2c3e50" stroke-width="2"/>
+<rect x="505" y="96" width="40" height="28" fill="#ecf0f1" stroke="#2c3e50" stroke-width="2"/>
+<text x="525.0" y="160.0" font-size="12" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >Empfänger</text>
+<text x="525.0" y="174.0" font-size="12" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >(Diode)</text>
+<path d="M545,110 C580,110 580,110 610,110" fill="none" stroke="#2c3e50" stroke-width="2"/>
+<circle cx="650" cy="110" r="38" fill="#fff" stroke="#2c3e50" stroke-width="2"/>
+<path d="M622,115 A30,30 0 0 1 678,115" fill="none" stroke="#7f8c8d" stroke-width="1.5"/>
+<line x1="650.0" y1="122.0" x2="668.0" y2="92.0" stroke="#c0392b" stroke-width="2.5" />
+<text x="650.0" y="138.0" font-size="14" text-anchor="middle" fill="#2c3e50" font-weight="bold" >A</text>
+<text x="650.0" y="172.0" font-size="12" text-anchor="middle" fill="#7f8c8d" font-weight="normal" >Messgerät</text>
+</g>
+</svg>
